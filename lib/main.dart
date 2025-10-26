@@ -6,6 +6,7 @@ void main() {
   runApp(const SGTApp());
 }
 
+// main app widget
 class SGTApp extends StatelessWidget {
   const SGTApp({super.key});
 
@@ -20,7 +21,7 @@ class SGTApp extends StatelessWidget {
   }
 }
 
-// ---------------- SPLASH SCREEN ----------------
+// splash screen widget
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
 
@@ -28,12 +29,13 @@ class SplashScreen extends StatefulWidget {
   State<SplashScreen> createState() => _SplashScreenState();
 }
 
+// splash screen state
 class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
     Timer(const Duration(seconds: 2), () {
-      Navigator.pushReplacement(
+      Navigator.pushReplacement( // navigate to main app after 2 sec
         context,
         MaterialPageRoute(builder: (context) => SavingsGoalTracker()),
       );

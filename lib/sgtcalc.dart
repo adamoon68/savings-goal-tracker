@@ -4,7 +4,7 @@ class SavingsGoalTracker extends StatefulWidget {
   @override
   _SavingsGoalTrackerState createState() => _SavingsGoalTrackerState();
 }
-
+// savings goal tracker state
 class _SavingsGoalTrackerState extends State<SavingsGoalTracker> {
   final TextEditingController targetController = TextEditingController();
   final TextEditingController periodController = TextEditingController();
@@ -132,7 +132,7 @@ class _SavingsGoalTrackerState extends State<SavingsGoalTracker> {
                   ),
                 if (result != null) ...[
                   Text(
-                    'You will reach your goal in ${result!.toStringAsFixed(1)} weeks.',
+                    'You will reach your goal in ${result!.toStringAsFixed(1)} weeks.', // display total weeks with 1 decimal point
                     style: const TextStyle(
                         fontSize: 16, fontWeight: FontWeight.bold),
                   ),
