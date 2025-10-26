@@ -12,12 +12,7 @@ class SGTApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Savings Goal Tracker',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(primarySwatch: Colors.green),
-      home: const SplashScreen(),
-    );
+  return const MaterialApp(home: SplashScreen());
   }
 }
 

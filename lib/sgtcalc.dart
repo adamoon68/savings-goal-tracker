@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
 class SavingsGoalTracker extends StatefulWidget {
+  const SavingsGoalTracker({super.key});
+
   @override
-  _SavingsGoalTrackerState createState() => _SavingsGoalTrackerState();
+  State<SavingsGoalTracker> createState() => _SavingsGoalTrackerState();
 }
 // savings goal tracker state
 class _SavingsGoalTrackerState extends State<SavingsGoalTracker> {
